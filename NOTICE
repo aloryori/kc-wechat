@@ -1,0 +1,11 @@
+本项目的微信 iLink（ClawBot）协议层（src/kc_wechat/weixin/）
+移植自以下 MIT 许可的项目，谨此致谢：
+
+- pan17/dsh-wechat — https://github.com/pan17/dsh-wechat (MIT)
+  微信协议层、扫码登录、长轮询、消息分段算法的直接参考实现。
+- Tencent openclaw-weixin (@tencent-weixin/openclaw-weixin) (MIT)
+  iLink 机器人协议的上游来源。
+- pan17/wechat-opencode — https://github.com/pan17/wechat-opencode (MIT)
+
+Kimi Code 接入层基于 Kimi Code 本地服务公开提供的
+KAP（Kimi Agent Protocol）运行时指南（GET /api/v1/kap.md）实现。
