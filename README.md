@@ -32,10 +32,10 @@ QQ / 微信 ←→ 官方机器人通道 ←→ kc-wechat（本程序） ←→ 
 
 ```bash
 # QQ 通道（推荐）
-pip install "kc-wechat[qq] @ git+https://github.com/<你的账号>/kc-wechat.git"
+pip install "kc-wechat[qq] @ git+https://github.com/aloryori/kc-wechat.git"
 
 # 或本地安装
-git clone <仓库地址> && cd kc-wechat
+git clone https://github.com/aloryori/kc-wechat.git && cd kc-wechat
 pip install -e ".[qq]"
 ```
 
